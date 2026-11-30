@@ -5,7 +5,7 @@ window.DAZHI_CONFIG = Object.freeze({
   phoneDigits: '8615095063690',
   location: 'Shandong, China',
   address: '',
-  gtmContainerId: '',
-  analyticsEnabled: false,
-  siteUrl: ''
+  gtmContainerId: 'GTM-P3ZSJ3Z3',
+  analyticsEnabled: true,
+  siteUrl: 'https://www.cortensteelplate.com'
 });
