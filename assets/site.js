@@ -2,7 +2,7 @@
 const page=document.body.dataset.page||'';
 const ownHosts=new Set([location.hostname.replace(/^www\./,'').toLowerCase(),'cortensteelplate.com']);
 const isLegalCreditPage=page==='photo-credits.html';
-document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{try{const host=new URL(a.href,location.href).hostname.replace(/^www\./,'').toLowerCase();if(ownHosts.has(host)||a.hasAttribute('data-material-reference'))return;a.href=page.includes('/')?'../contact.html':'contact.html';a.removeAttribute('target');a.removeAttribute('rel')}catch{}});
+document.querySelectorAll('a[href^="http://"],a[href^="https://"]').forEach(a=>{try{const host=new URL(a.href,location.href).hostname.replace(/^www\./,'').toLowerCase();if(ownHosts.has(host)||a.hasAttribute('data-material-reference')||(host==='wa.me'&&new URL(a.href,location.href).pathname==='/'+String(config.phoneDigits||'').replace(/\D/g,'')))return;a.href=page.includes('/')?'../contact.html':'contact.html';a.removeAttribute('target');a.removeAttribute('rel')}catch{}});
 if(isLegalCreditPage){document.body.innerHTML=document.body.innerHTML.replace(/KDB-Fassaden \(Norman60\)/g,'Norman60').replace(/kdb-fassaden\.de \(Norman60\)/g,'Norman60').replace(/DRUCK-WERK/g,'building signage').replace(/Rolled Alloys Specialty Metal Supplier/g,'Source photographer');}
 const toggle=document.querySelector('.mobile-toggle'),nav=document.querySelector('.nav');toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');toggle.textContent=open?'×':'☰';nav.classList.toggle('open',open)});const productMenu=[...document.querySelectorAll('.nav details')].find(d=>d.querySelector('summary')?.textContent.trim()==='Products');const productSummary=productMenu?.querySelector('summary');productMenu?.addEventListener('mouseenter',()=>{productMenu.open=true});productMenu?.addEventListener('mouseleave',()=>{productMenu.open=false});productSummary?.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();window.location.assign(page.includes('/')?'../products.html':'products.html')});const menus=[...document.querySelectorAll('.nav details')];menus.forEach(menu=>menu.addEventListener('toggle',()=>{if(menu.open)menus.forEach(other=>{if(other!==menu)other.open=false})}));document.addEventListener('click',e=>{if(!nav?.contains(e.target)&&!toggle?.contains(e.target)){menus.forEach(m=>m.open=false);nav?.classList.remove('open');toggle?.setAttribute('aria-expanded','false');if(toggle)toggle.textContent='☰'}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){const open=menus.find(m=>m.open);if(open){open.open=false;open.querySelector('summary').focus()}else{nav?.classList.remove('open');toggle?.setAttribute('aria-expanded','false');if(toggle)toggle.textContent='☰'}}});
 function filterCollection({searchId,selectId,cardSelector,attribute,countId,emptyId,resetId,noun}){const search=document.getElementById(searchId),select=document.getElementById(selectId);if(!search||!select)return;const cards=[...document.querySelectorAll(cardSelector)],count=document.getElementById(countId),empty=document.getElementById(emptyId);const update=()=>{const query=search.value.trim().toLowerCase(),family=select.value;let shown=0;cards.forEach(card=>{const match=(!query||card.dataset.search.includes(query))&&(family==='all'||card.dataset[attribute]===family);card.hidden=!match;if(match)shown++});count.textContent=shown+' '+noun+(shown===1?'':'s');empty.hidden=shown!==0};search.addEventListener('input',update);select.addEventListener('change',update);document.getElementById(resetId)?.addEventListener('click',()=>{search.value='';select.value='all';update();search.focus()});update();}
@@ -10,4 +10,31 @@ filterCollection({searchId:'product-search',selectId:'family-filter',cardSelecto
 filterCollection({searchId:'blog-search',selectId:'blog-filter',cardSelector:'.article-card',attribute:'category',countId:'blog-count',emptyId:'blog-empty',resetId:'reset-blog',noun:'guide'});
 document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));
 if(config.siteUrl){try{const base=new URL(config.siteUrl);if(base.protocol==='https:'){const url=new URL(document.body.dataset.page,base.href.replace(/\/?$/,'/')).href;const canonical=document.createElement('link');canonical.rel='canonical';canonical.href=url;document.head.append(canonical);const og=document.createElement('meta');og.setAttribute('property','og:url');og.content=url;document.head.append(og)}}catch{}}
+})();
+
+/* DAZHI event layer v1: values are controlled metadata, never form contents. */
+(()=>{'use strict';if(window.DAZHI_TRACKING)return;
+const allowed=new Set(['view_item','rfq_cta_click','rfq_start','rfq_summary_ready','contact_click','resource_download','rfq_export']);
+const enums={contact_method:new Set(['email','phone','whatsapp']),link_area:new Set(['header','footer','aside','rfq','main','floating','other']),export_method:new Set(['copy','download'])};
+const safePath=/^\/[a-z0-9/_.-]*$/i;
+function track(event,params={}){if(!allowed.has(event))return;const p={event,page_path:safePath.test(location.pathname)?location.pathname:'/',contact_method:null,link_area:null,product_id:null,resource_name:null,export_method:null,items:null};
+for(const [key,values]of Object.entries(enums))if(values.has(params[key]))p[key]=params[key];
+if(typeof params.product_id==='string'&&/^[a-z0-9-]{1,100}$/.test(params.product_id)){p.product_id=params.product_id;if(event==='view_item')p.items=[{item_id:p.product_id,item_name:p.product_id.replaceAll('-',' '),item_category:'Weathering steel'}];}
+if(typeof params.resource_name==='string'&&/^[a-z0-9_.-]{1,120}$/i.test(params.resource_name))p.resource_name=params.resource_name;
+window.dataLayer=window.dataLayer||[];window.dataLayer.push(p);}
+window.DAZHI_TRACKING=Object.freeze({track,version:1});
+const area=a=>a.closest('#rfq-result')?'rfq':a.closest('.floating-contact')?'floating':a.closest('.header')?'header':a.closest('footer')?'footer':a.closest('aside')?'aside':a.closest('main')?'main':'other';
+const config=window.DAZHI_CONFIG||{},phone=String(config.phoneDigits||'').replace(/\D/g,'');
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(!a)return;let u;try{u=new URL(a.getAttribute('href'),location.href);}catch{return;}const link_area=area(a);
+if(u.protocol==='mailto:'){track('contact_click',{contact_method:'email',link_area});return;}
+if(u.protocol==='tel:'){track('contact_click',{contact_method:'phone',link_area});return;}
+if(u.hostname==='wa.me'&&u.pathname==='/'+phone){track('contact_click',{contact_method:'whatsapp',link_area});return;}
+if(u.origin!==location.origin)return;
+if(u.pathname==='/rfq.html')track('rfq_cta_click',{link_area});
+if(u.pathname.startsWith('/downloads/')){const name=u.pathname.split('/').pop();if(/\.(?:pdf|csv|xlsx?|docx?|zip|txt)$/i.test(name))track('resource_download',{resource_name:name,link_area});}
+});
+const form=document.getElementById('rfq-form');if(form){let started=false;const start=()=>{if(started)return;started=true;track('rfq_start');};form.addEventListener('input',start);form.addEventListener('change',start);}
+const product=location.pathname.match(/^\/products\/([a-z0-9-]+)\.html$/);if(product)track('view_item',{product_id:product[1]});
+/* Disabled until the owner supplies a container and enables the confirmed setup. */
+if(config.analyticsEnabled===true&&/^GTM-[A-Z0-9]+$/.test(config.gtmContainerId||'')&&!document.querySelector('script[src*="googletagmanager.com/gtm.js"]')){window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+encodeURIComponent(config.gtmContainerId);document.head.append(s);}
 })();

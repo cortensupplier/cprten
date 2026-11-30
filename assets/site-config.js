@@ -5,5 +5,7 @@ window.DAZHI_CONFIG = Object.freeze({
   phoneDigits: '8615095063690',
   location: 'Shandong, China',
   address: '',
+  gtmContainerId: '',
+  analyticsEnabled: false,
   siteUrl: ''
 });
