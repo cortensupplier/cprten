@@ -1,0 +1,3 @@
+Example only; not an offer or actual shipment record
+thickness_mm,width_mm,length_mm,quantity,density_kg_m3,cutout_area_per_piece_mm2,net_mass_per_piece_kg,total_mass_kg
+6,1000,2000,1,7850,0,94.2,94.2

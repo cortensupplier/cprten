@@ -1,12 +1,17 @@
 # SHANDONG DAZHI — Weathering Steel Plate
 
-The site focuses on weathering steel plate and cut plate blanks. Product pages describe inquiry scopes; they do not prove live inventory, certification or project supply. Confirm the exact grade, standard edition, thickness, dimensions and documents before ordering.
+Supplier website for weathering steel plate, sheet and strip inquiries and drawing-defined plate blanks. Based in Shandong, China. Product pages are inquiry references, not live inventory or evidence of certification, factory ownership or project supply.
 
-Primary pages:
-- https://www.cortensteelplate.com/products.html
-- https://www.cortensteelplate.com/comparison.html
-- https://www.cortensteelplate.com/processing.html
-- https://www.cortensteelplate.com/blog.html
-- https://www.cortensteelplate.com/rfq.html
+## Start here
+- https://www.cortensteelplate.com/about.html: Supplier identity and qualification route.
+- https://www.cortensteelplate.com/materials.html: ASTM, EN, GB and JIS purchase references; not an equivalence chart.
+- https://www.cortensteelplate.com/products.html: Product-form and grade library.
+- https://www.cortensteelplate.com/buying-guide.html: Grade, dimensions, price, MOQ, lead-time and document questions.
+- https://www.cortensteelplate.com/faq.html: Direct answers to common purchasing questions.
+- https://www.cortensteelplate.com/blog.html: Technical and purchasing guide library.
+- https://www.cortensteelplate.com/tools.html: Weight and quotation comparison tools with visible formulas and assumptions.
+- https://www.cortensteelplate.com/quality.html: Supplier qualification and order-specific material records.
+- https://www.cortensteelplate.com/rfq.html: Browser-based inquiry preparation. A summary is not a sent or received inquiry.
 
-Contact: cortensupplier@gmail.com
+Contact: cortensupplier@gmail.com; +86 150 9506 3690.
+Confirm the exact designation, standard edition, product form, dimensions, documents and commercial scope for each actual order.
