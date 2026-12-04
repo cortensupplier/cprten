@@ -1,0 +1,17 @@
+PLATE PACKING-LIST REVIEW
+Order / shipment reference:
+Packing date:
+Package mark:
+Grade / condition:
+Piece or part marks:
+Heat and certificate references:
+Size in mm and piece quantity per line:
+Package external length x width x height (mm):
+Theoretical or measured net mass (kg):
+Packaging tare (kg):
+Gross mass (kg):
+Protection / separators / agreed visible-face handling:
+Destination and delivery basis:
+Document references:
+Receiving quantity and condition observations:
+Discrepancy and resolution reference:

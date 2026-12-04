@@ -1,0 +1,15 @@
+INSPECTION DOCUMENT REQUEST
+Worksheet — complete for the actual order
+Supplier / buyer:
+Inquiry or order reference:
+Product standard and edition:
+Grade / type and condition:
+Plate sizes in mm and quantities:
+Required document type (EN 10204 2.1 / 2.2 / 3.1 / 3.2 or other):
+Heat and test-unit identification:
+Chemical analysis and acceptance basis:
+Mechanical tests, specimen requirements and units:
+Additional tests / witness points:
+Inspection party and review responsibility:
+Required document delivery stage:
+Open questions / resolution reference:

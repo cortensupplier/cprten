@@ -1,6 +1,6 @@
 # SHANDONG DAZHI — Weathering Steel Plate
 
-Supplier website for weathering steel plate, sheet and strip inquiries and drawing-defined plate blanks. Based in Shandong, China. Product pages are inquiry references, not live inventory or evidence of certification, factory ownership or project supply.
+Supplier website for weathering steel plate, sheet and strip inquiries and drawing-defined plate blanks. Based in Shandong, China. 
 
 ## Start here
 - https://www.cortensteelplate.com/about.html: Supplier identity and qualification route.
@@ -15,3 +15,15 @@ Supplier website for weathering steel plate, sheet and strip inquiries and drawi
 
 Contact: cortensupplier@gmail.com; +86 150 9506 3690.
 Confirm the exact designation, standard edition, product form, dimensions, documents and commercial scope for each actual order.
+
+## Buyer support and material records
+- https://www.cortensteelplate.com/about.html: SHANDONG DAZHI in Shandong, China: company contact details, weathering steel product references and a clear supplier qualification route.
+- https://www.cortensteelplate.com/contact.html: Send grade, plate dimensions in mm, quantities, drawings and destination to SHANDONG DAZHI by email, phone or WhatsApp.
+- https://www.cortensteelplate.com/quality.html: Plan plate acceptance with heat identification, chemical and mechanical results, dimensions, hold points and order-specific inspection records.
+- https://www.cortensteelplate.com/processing.html: Define cut plate blanks with dimensions in mm, drawing revisions, holes, bevels, tolerances and traceability from the parent plate.
+- https://www.cortensteelplate.com/packaging.html: Prepare steel plate package marks, piece counts, theoretical net weights, gross weights and receiving records for the shipment.
+- https://www.cortensteelplate.com/faq.html: Direct answers about weathering steel grades, plate sizes, weight, inspection documents, traceability and quotation requirements.
+- https://www.cortensteelplate.com/catalog.html: Download RFQ worksheets, an inspection-document request, a heat traceability register and a packing-list checklist for steel plate orders.
+- https://www.cortensteelplate.com/buyer-support.html: Find SHANDONG DAZHI company details, contact channels, quality checks, processing, packing, inspection documents and heat traceability resources.
+- https://www.cortensteelplate.com/inspection-documents.html: Understand EN 10204 document types, check mill certificate fields and define a document package for a weathering steel plate purchase.
+- https://www.cortensteelplate.com/material-traceability.html: Connect parent plate heat numbers, cut part marks, drawing revisions, certificate references and package records with a worked register example.
