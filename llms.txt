@@ -27,3 +27,6 @@ Confirm the exact designation, standard edition, product form, dimensions, docum
 - https://www.cortensteelplate.com/buyer-support.html: Find SHANDONG DAZHI company details, contact channels, quality checks, processing, packing, inspection documents and heat traceability resources.
 - https://www.cortensteelplate.com/inspection-documents.html: Understand EN 10204 document types, check mill certificate fields and define a document package for a weathering steel plate purchase.
 - https://www.cortensteelplate.com/material-traceability.html: Connect parent plate heat numbers, cut part marks, drawing revisions, certificate references and package records with a worked register example.
+
+## Bridge plate specification and project procurement
+- https://www.cortensteelplate.com/blog/weathering-steel-bridge-plate-specification-guide.html: Compare US ASTM/AASHTO, UK and EU EN and Australian AS/NZS bridge weathering-steel references, public engineering guidance, exposure boundaries, Buy America caveats and project RFQ/inspection evidence. Standards are not automatic equivalents.
